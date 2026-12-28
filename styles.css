@@ -25,7 +25,9 @@ body {
     transition: background-color 0.15s ease, color 0.15s ease;
 }
 
-.nav-link.active {
+.nav-link.active,
+.nav-link.active:hover,
+.nav-link.active:focus {
     background-color: #111827;
     color: #ffffff;
     font-weight: 600;

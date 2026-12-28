@@ -266,7 +266,9 @@ function buildHarvardPdf(cvData, lang, options = {}) {
 
     // 2. Contact (auto 2 centered lines if links make it wide)
     const c = cvData.contacto || {};
-    const phone = [c.telefono_codigo || "", c.telefono || ""].join(" ").trim();
+    const phone = (c.telefono || "").trim()
+        ? [c.telefono_codigo || "", c.telefono || ""].join(" ").trim()
+        : "";
     const loc = getLangValue(c.direccion, lang);
     const email = (c.email || "").trim();
     const linkedin = (c.linkedin || "").trim();

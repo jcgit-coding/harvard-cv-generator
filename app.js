@@ -301,7 +301,7 @@ function renderSection() {
                                 }).join('')}
                             </select>
                             <input type="text" placeholder="Number" value="${escapeHtml(cvData.contacto.telefono)}" oninput="updateNested('contacto', 'telefono', this.value)" class="input-field flex-1 pr-10 ${phoneLocked ? 'bg-slate-50 text-slate-500' : 'bg-white text-slate-900'}" ${phoneLocked ? 'readonly' : ''}>
-                            <button type="button" onclick="toggleLock('f_phone')" class="absolute right-2 top-2 p-1.5 rounded-md transition ${phoneLocked ? 'text-slate-400' : 'text-slate-300 hover:text-slate-700 hover:bg-slate-100'}">
+                            <button type="button" onclick="toggleLock('f_phone')" title="${phoneLocked ? 'Unlock field' : 'Lock field'}" aria-label="${phoneLocked ? 'Unlock phone field' : 'Lock phone field'}" class="absolute right-2 top-2 p-1.5 rounded-md transition ${phoneLocked ? 'text-slate-400' : 'text-slate-300 hover:text-slate-700 hover:bg-slate-100'}">
                                 <i data-lucide="${phoneLocked ? 'lock' : 'unlock'}" class="w-4 h-4"></i>
                             </button>
                         </div>
