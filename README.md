@@ -29,6 +29,11 @@ A free, privacy-first, bilingual (Spanish / English) Harvard-style CV generator 
 - `pdf-generator.js` — Modular jsPDF Harvard layout engine
 - `app.js` — State management, `localStorage` persistence, locking, reordering
 
+## Documentation
+
+- [Architecture & Data Schema](docs/ARCHITECTURE.md)
+- [Changelog](docs/CHANGELOG.md)
+
 ## License
 
 MIT License
